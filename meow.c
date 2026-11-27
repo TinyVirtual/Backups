@@ -8,7 +8,7 @@ char *meows[] = {
     "Meow","Mewo",
     "Nya","Miau",
     "Mrow","*purrs*",
-    "Mrew"
+    "Mrew","Wawa"
 };
 
 char *faces[] = {
@@ -52,7 +52,7 @@ int main(int argc,char **argv){
 
     for(int i = 1; i < argc; i++){
         if(meowtable[i]){
-            printf("%s%s ",meows[rand()%7],((rand()%10)<=3)?"~":"" );
+            printf("%s%s ",meows[rand()%8],((rand()%10)<=3)?"~":"" );
         }
     }
     int facecount = ((argc>=4)?4:argc);
